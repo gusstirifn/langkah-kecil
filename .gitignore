@@ -1,0 +1,25 @@
+# Dependensi & hasil build
+node_modules/
+dist/
+dev-dist/
+
+# Dokumen markdown (catatan internal, aturan AI, docs/) — README.md tetap diunggah
+*.md
+!README.md
+
+# Pengaturan AI agent & alat uji
+.claude/
+.playwright-mcp/
+playwright-report/
+test-results/
+
+# Rahasia / environment
+.env
+.env.*
+
+# Log & file sistem/editor
+*.log
+.DS_Store
+.vscode/
+.idea/
+*.swp

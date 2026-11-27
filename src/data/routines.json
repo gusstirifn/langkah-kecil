@@ -1,0 +1,64 @@
+[
+  {
+    "id": "bangun-pagi",
+    "judul": "Bangun pagi",
+    "langkah": [
+      { "label": "Bangun", "gambar": "bangun", "suara": "rutin-bangun" },
+      { "label": "Ke kamar mandi", "gambar": "kamar-mandi", "suara": "rutin-kamar-mandi" },
+      { "label": "Sikat gigi", "gambar": "sikat-gigi", "suara": "rutin-sikat-gigi" }
+    ]
+  },
+  {
+    "id": "mandi",
+    "judul": "Mandi",
+    "langkah": [
+      { "label": "Lepas baju", "gambar": "lepas-baju", "suara": "rutin-lepas-baju" },
+      { "label": "Siram air", "gambar": "siram-air", "suara": "rutin-siram-air" },
+      { "label": "Sabunan", "gambar": "sabunan", "suara": "rutin-sabunan" },
+      { "label": "Bilas", "gambar": "bilas", "suara": "rutin-bilas" },
+      { "label": "Handukan", "gambar": "handukan", "suara": "rutin-handukan" }
+    ]
+  },
+  {
+    "id": "cuci-tangan",
+    "judul": "Cuci tangan",
+    "langkah": [
+      { "label": "Basahi tangan", "gambar": "basahi", "suara": "rutin-basahi" },
+      { "label": "Pakai sabun", "gambar": "sabun", "suara": "rutin-sabun" },
+      { "label": "Gosok", "gambar": "gosok", "suara": "rutin-gosok" },
+      { "label": "Bilas", "gambar": "bilas-tangan", "suara": "rutin-bilas-tangan" },
+      { "label": "Keringkan", "gambar": "keringkan", "suara": "rutin-keringkan" }
+    ]
+  },
+  {
+    "id": "ke-sekolah",
+    "judul": "Bersiap ke sekolah",
+    "langkah": [
+      { "label": "Pakai seragam", "gambar": "seragam", "suara": "rutin-seragam" },
+      { "label": "Sarapan", "gambar": "sarapan", "suara": "rutin-sarapan" },
+      { "label": "Pakai sepatu", "gambar": "sepatu", "suara": "rutin-sepatu" },
+      { "label": "Berangkat", "gambar": "berangkat", "suara": "rutin-berangkat" }
+    ]
+  },
+  {
+    "id": "makan",
+    "judul": "Makan",
+    "langkah": [
+      { "label": "Cuci tangan", "gambar": "cuci-tangan", "suara": "rutin-cuci-tangan" },
+      { "label": "Berdoa", "gambar": "berdoa", "suara": "rutin-berdoa" },
+      { "label": "Makan", "gambar": "makan", "suara": "rutin-makan" },
+      { "label": "Minum", "gambar": "minum", "suara": "rutin-minum" },
+      { "label": "Bereskan piring", "gambar": "bereskan", "suara": "rutin-bereskan" }
+    ]
+  },
+  {
+    "id": "sebelum-tidur",
+    "judul": "Sebelum tidur",
+    "langkah": [
+      { "label": "Sikat gigi", "gambar": "sikat-gigi", "suara": "rutin-sikat-gigi" },
+      { "label": "Pakai piyama", "gambar": "piyama", "suara": "rutin-piyama" },
+      { "label": "Berdoa", "gambar": "berdoa", "suara": "rutin-berdoa" },
+      { "label": "Tidur", "gambar": "tidur", "suara": "rutin-tidur" }
+    ]
+  }
+]
