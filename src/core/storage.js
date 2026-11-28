@@ -8,6 +8,7 @@ const DEFAULT_SETTINGS = {
   animation: true,    // animasi maskot dan bintang
   tolerance: 'lebar', // toleransi tracing: lebar | sedang | sempit
   letterLevel: 1,     // 1 Kenal, 2 Ikuti, 3 Mandiri
+  letterOrder: null,  // null = urutan bawaan level, atau array mis. ['L','T','I']
   routineLevel: 'mudah', // mudah | sedang | sulit
   tapMode: false      // mode ketuk-ketuk untuk Rutinitas (tanpa menyeret)
 };

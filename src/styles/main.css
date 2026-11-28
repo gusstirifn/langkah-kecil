@@ -263,3 +263,43 @@ button.clay:active, button.clay-sm:active, .icon-btn:active {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 .reduce-motion *, .reduce-motion *::before, .reduce-motion *::after { animation: none !important; transition: none !important; }
+
+/* ---------- Kanvas tracing ---------- */
+.tracer { position: relative; flex: 1; min-height: 0; touch-action: none; }
+.tracer-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; -webkit-touch-callout: none; }
+
+/* ---------- Layar tracing ---------- */
+.trace-screen { height: 100vh; height: 100dvh; }
+.progress-dots { display: flex; gap: 16px; }
+.progress-dots span { width: 26px; height: 26px; border-radius: 50%; background: var(--well); box-shadow: var(--shadow-well); }
+.progress-dots .done { background: var(--green); box-shadow: none; }
+.progress-dots .current { background: var(--coral); box-shadow: none; outline: 4px solid var(--white); }
+.trace-main { flex: 1; min-height: 0; display: grid; grid-template-columns: 1fr minmax(280px, 30%); gap: clamp(16px, 2.4vw, 32px); }
+.trace-board { min-height: 0; display: flex; border-radius: 44px; background: var(--white); }
+.trace-side { min-height: 0; display: flex; flex-direction: column; gap: 20px; }
+.example-card { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 24px; border-radius: 36px; background: var(--white); }
+.example-ball { width: clamp(88px, 12vh, 130px); aspect-ratio: 1; }
+.example-word { margin: 0; text-align: center; overflow-wrap: anywhere; font-size: clamp(28px, 3vw, 38px); font-weight: 500; }
+.example-word b { font-weight: 600; font-size: 1.25em; }
+.listen-btn {
+  min-height: 72px; border-radius: 24px; background: var(--yellow); color: var(--ink);
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  font-family: var(--font-display); font-weight: 600; font-size: 24px;
+}
+.trace-side .mascot-row { gap: 12px; }
+.trace-side .bubble { padding: 14px 18px; }
+
+/* ---------- Layar pujian ---------- */
+.btn.white { background: var(--white); color: var(--ink); }
+.reward-body { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(20px, 4vh, 40px); }
+.stars { display: flex; align-items: flex-end; gap: clamp(16px, 3vw, 36px); }
+/* Bayangan di pembungkus, karena clip-path pada bintang ikut memotong bayangan */
+.star-wrap { display: block; filter: drop-shadow(0 8px 0 #D9A93E) drop-shadow(0 14px 14px rgba(36, 50, 74, .18)); }
+.star-wrap.mid { margin-bottom: 36px; }
+.star {
+  display: block; width: clamp(110px, 14vw, 160px); aspect-ratio: 1;
+  clip-path: polygon(50% 3%, 62% 36%, 97% 37%, 69% 58%, 79% 93%, 50% 72%, 21% 93%, 31% 58%, 3% 37%, 38% 36%);
+  background: radial-gradient(circle at 38% 30%, rgba(255, 255, 255, .8) 0 8%, rgba(255, 255, 255, 0) 30%), var(--yellow);
+}
+.star-wrap.mid .star { width: clamp(130px, 17vw, 190px); }
+.reward-actions { display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; }

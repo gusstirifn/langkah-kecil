@@ -50,25 +50,6 @@ public/
 Kalau file belum ada, teks cadangan dibacakan oleh suara bawaan perangkat.
 Jadi game sudah bisa dicoba sebelum semua rekaman siap.
 
-## Deploy ke Netlify (gratis)
-
-1. Buat repositori baru di GitHub, lalu dari folder ini jalankan:
-   ```bash
-   git init
-   git add .
-   git commit -m "Fase 2: kerangka Langkah Kecil"
-   git branch -M main
-   git remote add origin https://github.com/<username>/langkah-kecil.git
-   git push -u origin main
-   ```
-2. Masuk ke [app.netlify.com](https://app.netlify.com) dengan akun GitHub, lalu pilih
-   **Add new site → Import an existing project → GitHub** dan pilih repositori `langkah-kecil`.
-3. Pengaturan build terbaca otomatis dari `netlify.toml` (`npm run build`, folder `dist`). Klik **Deploy**.
-4. Setelah selesai, buka alamat `https://<nama>.netlify.app` di tablet. Di Chrome Android,
-   pilih menu ⋮ → **Instal aplikasi** / **Tambahkan ke layar utama**.
-
-Setiap `git push` berikutnya akan otomatis di-deploy ulang.
-
 ## Lisensi aset
 
 Font Fredoka dan Lexend: SIL Open Font License (dipasang lewat paket `@fontsource`).

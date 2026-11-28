@@ -11,11 +11,14 @@ import { homeScreen } from './screens/home.js';
 import { menuScreen } from './screens/menu.js';
 import { teacherScreen } from './screens/teacher.js';
 import { comingSoon } from './screens/comingSoon.js';
+import { tracingScreen } from './screens/tracing.js';
+import { rewardScreen } from './screens/reward.js';
 
 register('home', homeScreen);
 register('menu', menuScreen);
 register('guru', teacherScreen);
-register('huruf', comingSoon('Huruf & Angka'));      // Fase 3
+register('huruf', tracingScreen);
+register('pujian', rewardScreen);
 register('rutinitas', comingSoon('Rutinitas Harian')); // Fase 4
 
 // Ikuti setelan "kurangi gerakan" perangkat

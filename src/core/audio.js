@@ -19,6 +19,7 @@ export function stop() {
 /**
  * @param {string} name  nama file tanpa ekstensi, mis. 'huruf-a' atau 'pujian-hebat'
  * @param {string} text  teks cadangan yang dibacakan bila rekaman belum ada
+ * @returns {Promise<void>} selesai saat suara habis atau dihentikan
  */
 export async function say(name, text) {
   if (!getSettings().sound) return;
@@ -29,21 +30,25 @@ export async function say(name, text) {
       const audio = new Audio(`/audio/${name}.mp3`);
       current = audio;
       await audio.play();
-      return;
+      // Selesai saat habis atau dihentikan, supaya beberapa suara bisa dirangkai berurutan
+      return new Promise((resolve) => { audio.onended = audio.onpause = resolve; });
     } catch {
       missing.add(name);
     }
   }
-  speak(text);
+  return speak(text);
 }
 
 export function speak(text) {
-  if (!text || !('speechSynthesis' in window) || !getSettings().sound) return;
+  if (!text || !('speechSynthesis' in window) || !getSettings().sound) return Promise.resolve();
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'id-ID';
   u.rate = 0.85; // sedikit lebih lambat agar mudah dipahami
   u.pitch = 1.1;
   const voice = window.speechSynthesis.getVoices().find((v) => v.lang?.startsWith('id'));
   if (voice) u.voice = voice;
-  window.speechSynthesis.speak(u);
+  return new Promise((resolve) => {
+    u.onend = u.onerror = resolve;
+    window.speechSynthesis.speak(u);
+  });
 }
